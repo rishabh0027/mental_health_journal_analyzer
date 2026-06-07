@@ -23,5 +23,5 @@ A web application that helps users write daily journal entries and analyze emoti
    npm start
 
 ## Author
-Aditya Chandra
-GitHub: https://github.com/adityachandra07
+Rishabh Singh
+GitHub:https://github.com/rishabh0027
